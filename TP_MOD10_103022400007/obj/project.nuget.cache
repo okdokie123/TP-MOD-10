@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "tp6UPX9umfs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Erland\\OneDrive\\Documents\\Kuliah stuff\\Semester 4\\KPL\\Lab\\CodeProject\\TP_MOD10_103022400007\\TP_MOD10_103022400007\\TP_MOD10_103022400007.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Erland\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.4\\microsoft.aspnetcore.openapi.10.0.4.nupkg.sha512",
+    "C:\\Users\\Erland\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
